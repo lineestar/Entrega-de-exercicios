@@ -1,0 +1,25 @@
+*{
+    margin: 0%;
+}
+h1{
+    color: rgb(87, 3, 3);
+    text-align: center;
+}
+.campo{
+    text-align: center;
+}
+.blog{
+    background-color: blanchedalmond;
+    text-align: center;
+
+}
+.grupo{
+    background-color: bisque;
+    border-radius: 20px;
+    margin: 30px;
+    padding: 40px;
+    color: brown;
+}
+.IOS{
+    text-align: center;
+}
