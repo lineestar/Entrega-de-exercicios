@@ -1,0 +1,95 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+.cabeçalho{ /*mudando a cor de fundo, de letra, espaçamento interno, tornando o elemento fixo, centralizando os elementos*/
+    background-color: rgb(91, 91, 235);
+    color: rgb(25, 25, 134);
+    padding: 20px;
+    position: sticky;/*faz a pagina do elemento fixo*/
+    top: 0; /*mechendo na distancia do topo*/
+    z-index: 10; /*mechendo nas camadas, quanto maior o numero mais pra frente/ fica a cima dos elementos*/
+    text-align: center;
+   
+}
+.cabeçalho p{
+    color: rgb(5, 5, 88);
+    margin-top: 9px;
+}
+.container{
+    display: grid;
+    gap: 20px;
+    padding: 40px 20px;
+    min-height: 100vh;
+    transition: all 0.5s ease; /*transição suave*/
+}
+.card{
+    background-color: rgb(145, 215, 236);
+    color: rgb(14, 113, 131);
+    border-radius: 20px;
+    font-size: 1.2em;
+    height: 150px;
+    font-weight: 800;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+/*==================================
+📱🤳 MOBILE= CELULAR (até 600px)
+====================================*/
+@media (max-width:600px){
+    body{
+        background-color: rgb(245, 154, 215);
+    }
+    .cabeçalho{
+        background-color: rgb(181, 124, 235);
+        color: rgb(100, 6, 189);
+    }
+    header h1::after{
+        content: "(Mobile)";
+    }
+    .container{
+        grid-template-columns: 1fr;
+    }
+   
+}
+/*==================================
+📱 TABLET=(601PX 1024PX)
+====================================*/
+/*modelo para tablet/ */
+@media (min-width:601px) and (max-width:1024px){
+    body{
+        background-color: rgb(182, 233, 17);
+
+    }
+    .cabeçalho h1::after{
+        content: "(Tablet)";
+    }
+   .container{
+    grid-template-columns: 1fr 1fr;
+   }
+}
+/*==================================
+📱 TABLET=(601PX 1024PX)
+====================================*/
+@media (min-width: 1025px){
+    .container{
+        grid-template-columns: repeat(4,1fr);
+    }
+    header1 h1::after{
+        content: "{Desktop}";
+    }
+}
+
+
+
